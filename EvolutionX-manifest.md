@@ -11,4 +11,5 @@
   <project name="vendor_xiaomi_odin" path="vendor/xiaomi/odin" remote="inkypen" />
   <project name="vendor_xiaomi_odin-firmware" path="vendor/xiaomi/odin-firmware" remote="inkypen-gitlab" />
   <project name="prebuilts_clang_host_linux-x86" path="prebuilts/clang/host/linux-x86/clang-r468909b" revision="clang-r498229b" remote="inkypen-gitlab" />
-</manifest>```
+</manifest>
+```
