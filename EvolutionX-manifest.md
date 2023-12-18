@@ -1,4 +1,3 @@
-`.repo/local_manifests/odin.xml`
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
@@ -9,7 +8,6 @@
 
   <project name="device_xiaomi_odin" path="device/xiaomi/odin" remote="igyene" />
   <project name="kernel_xiaomi_odin" path="kernel/xiaomi/odin" remote="inkypen" revision="ksu"/>
-<!-- todo: add KSU repo to clone -->
   <project name="vendor_xiaomi_odin" path="vendor/xiaomi/odin" remote="inkypen" />
   <project name="vendor_xiaomi_odin-firmware" path="vendor/xiaomi/odin-firmware" remote="inkypen-gitlab" />
   <project name="prebuilts_clang_host_linux-x86" path="prebuilts/clang/host/linux-x86/clang-r468909b" revision="clang-r498229b" remote="inkypen-gitlab" />
