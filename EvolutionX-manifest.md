@@ -3,12 +3,13 @@
 <manifest>
   <remote  name="inkypen" fetch="https://github.com/Inkypen79" revision="lineage-21.0" />
   <remote  name="igyene" fetch="https://github.com/igyene" revision="evox14" />
-  <remote  name="evox" fetch="https://github.com/Evolution-X" revision="uqpr2" />
+  <remote  name="evox" fetch="https://github.com/Evolution-X" revision="udc" />
   <remote  name="inkypen-gitlab" fetch="https://gitlab.com/Inkypen" revision="lineage-21.0" />
 
   <project name="device_xiaomi_odin" path="device/xiaomi/odin" remote="igyene" />
   <project name="kernel_xiaomi_odin" path="kernel/xiaomi/odin" remote="inkypen" />
   <project name="vendor_xiaomi_odin" path="vendor/xiaomi/odin" remote="inkypen" />
+  <project name="hardware_xiaomi" path="hardware/xiaomi" remote="evox" />
   <project name="vendor_xiaomi_odin-firmware" path="vendor/xiaomi/odin-firmware" remote="inkypen-gitlab" />
   <project name="prebuilts_clang_host_linux-x86" path="prebuilts/clang/host/linux-x86/clang-r522817" revision="clang-r522817" remote="inkypen-gitlab" />
 </manifest>
