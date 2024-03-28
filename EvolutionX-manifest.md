@@ -3,7 +3,6 @@
 <manifest>
   <remote  name="inkypen" fetch="https://github.com/Inkypen79" revision="lineage-21.0" />
   <remote  name="igyene" fetch="https://github.com/igyene" revision="evox14" />
-  <remote  name="evox" fetch="https://github.com/Evolution-X" revision="udc" />
   <remote  name="inkypen-gitlab" fetch="https://gitlab.com/Inkypen" revision="lineage-21.0" />
 
   <project name="device_xiaomi_odin" path="device/xiaomi/odin" remote="igyene" />
