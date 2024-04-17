@@ -2,7 +2,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote  name="inkypen" fetch="https://github.com/Inkypen79" revision="lineage-21.0" />
-  <remote  name="igyene" fetch="https://github.com/igyene" revision="fourteen" />
+  <remote  name="igyene" fetch="https://github.com/igyene" revision="pixelos14" />
   <remote  name="pos" fetch="https://github.com/PixelOS-AOSP" revision="fourteen" />
   <remote  name="inkypen-gitlab" fetch="https://gitlab.com/Inkypen" revision="lineage-21.0" />
 
